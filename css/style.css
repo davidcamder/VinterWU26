@@ -1,1 +1,13 @@
-/* Här skrivs all din CSS */
+#wrapper {
+    display: grid;
+    height: 100vh;
+    grid-template-areas: 
+    'hd hd hd hd'
+    'ft ft ft ft'
+    'mn mn mn mn'
+}
+
+header {
+    grid-area: hd;
+    grid-template-rows: minmax(10%/1fr);
+}
